@@ -1,0 +1,72 @@
+project_id = "our_little_health_local"
+
+[api]
+enabled = true
+port = 39941
+schemas = ["public"]
+
+[db]
+port = 39942
+shadow_port = 39940
+major_version = 17
+
+[db.seed]
+enabled = false
+
+[realtime]
+enabled = false
+
+[studio]
+enabled = false
+
+[local_smtp]
+enabled = true
+port = 39944
+
+[storage]
+enabled = true
+file_size_limit = "3MiB"
+
+[storage.buckets.olh-private-attachments]
+public = false
+file_size_limit = "3MiB"
+allowed_mime_types = ["application/pdf", "image/jpeg", "image/png", "image/webp"]
+
+[storage.s3_protocol]
+enabled = false
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:39943"
+additional_redirect_urls = ["http://127.0.0.1:39943/auth/confirm"]
+enable_signup = true
+enable_anonymous_sign_ins = false
+minimum_password_length = 12
+
+[auth.rate_limit]
+email_sent = 40
+
+[auth.email]
+enabled = true
+enable_signup = true
+enable_confirmations = true
+double_confirm_changes = true
+max_frequency = "1s"
+
+[auth.email.template.confirmation]
+subject = "确认 Our Little Health 账号"
+content_path = "./supabase/templates/confirmation.html"
+
+[auth.email.template.recovery]
+subject = "重设 Our Little Health 密码"
+content_path = "./supabase/templates/recovery.html"
+
+[auth.email.template.invite]
+subject = "接受 Our Little Health 账号邀请"
+content_path = "./supabase/templates/invite.html"
+
+[edge_runtime]
+enabled = false
+
+[analytics]
+enabled = false

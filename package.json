@@ -1,0 +1,49 @@
+{
+  "name": "our-little-health",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start --hostname 127.0.0.1",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-concurrency=4 tests/*.test.mjs",
+    "verify:build": "node scripts/verify-build.mjs",
+    "test:stage29": "node tests/stage29-supabase.mjs",
+    "test:stage30": "node tests/stage30-supabase.mjs",
+    "test:stage31": "node tests/stage31-supabase.mjs",
+    "import:legacy-sleep": "node scripts/import-legacy-sleep.mjs"
+  },
+  "dependencies": {
+    "@radix-ui/react-slot": "^1.5.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.118.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "next": "16.4.5",
+    "pdfjs-dist": "6.5.438",
+    "pg": "8.23.1",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1",
+    "sharp": "0.35.5",
+    "tailwind-merge": "^3.7.0"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "0.5.15",
+    "@playwright/test": "1.65.1",
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "^20",
+    "@types/pg": "8.23.1",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": "24.x"
+  }
+}

@@ -1,0 +1,17 @@
+.attachment-panel { display: grid; gap: .7rem; min-width: 0; padding-block: .75rem; }
+.attachment-panel h3, .attachment-panel p { margin: 0; }
+.attachment-caption { color: var(--ink-soft, #52524c); font-size: .875rem; }
+.attachment-list { display: grid; gap: .4rem; list-style: none; padding: 0; margin: 0; }
+.attachment-row { min-width: 0; padding-block: .75rem; border-top: 1px solid var(--line, #ddd); }
+.attachment-row strong { overflow-wrap: anywhere; }
+.attachment-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .75rem; }
+.attachment-actions button, .attachment-upload button { min-height: 2.75rem; }
+.attachment-upload { display: grid; gap: .45rem; justify-items: start; }
+.attachment-upload label { display: grid; gap: .15rem; }
+.attachment-upload input { max-width: 100%; min-width: 0; }
+.attachment-confirm { padding: .65rem; border: 1px solid var(--line, #ddd); border-radius: .5rem; }
+.attachment-preview { display: grid; gap: .5rem; justify-items: start; margin: .5rem 0; }
+.attachment-preview canvas, .attachment-preview img { max-width: 100%; height: auto; border-radius: .4rem; }
+.attachment-progress { display: flex; flex-wrap: wrap; align-items: center; gap: .35rem .65rem; font-variant-numeric: tabular-nums; }
+.attachment-progress p { flex-basis: 100%; }
+.attachment-progress progress { width: min(100%,14rem); accent-color: var(--accent-deep); }
